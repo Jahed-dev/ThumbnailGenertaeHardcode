@@ -1,20 +1,9 @@
-<?php
+<!-- <form action="./controller/CheckNumber.php" method="GET">
+  <input type="text" name="number"><br><br>
+  <button>click me</button>
+</form><br><br> -->
 
-function thumbnail($url){
-   $urlArray = explode("?si=",$url);
-   if(count($urlArray) == 1){
-   $baseUrl = explode("watch?v=",$url);
-   }
-   
-   else{
-       $baseUrl = explode("youtu.be/",$urlArray[0]);
-       }
-     $youtubeId = end($baseUrl);
-    $api = "https://img.youtube.com/vi/$youtubeId/maxresdefault.jpg";
-    print_r( "<img src=$api>") ;
-  }
-    thumbnail("https://www.youtube.com/watch?v=9WN_3GhpdJ4");
-   
-
-
-?>
+<form action="./controller/GenerateThumbnail.php" method="POST">
+  <input type="text" name="Youtube_url"><br><br>
+  <button>ThumbnailGenerator</button>
+</form>
